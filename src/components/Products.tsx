@@ -1,36 +1,49 @@
 import { Cog, Wrench, Droplets, Zap, Link, Ruler } from 'lucide-react';
 
+import motosserraImg from '@/assets/products/motosserra.jpg';
+import rocadeiraImg from '@/assets/products/rocadeira.jpg';
+import pulverizadorImg from '@/assets/products/pulverizador.jpg';
+import motobombaImg from '@/assets/products/motobomba.jpg';
+import correntesImg from '@/assets/products/correntes.jpg';
+import ferramentasImg from '@/assets/products/ferramentas.jpg';
+
 const Products = () => {
   const products = [
     {
       icon: Cog,
       title: 'Motosserras',
       description: 'Equipamentos de alta performance para corte de madeira com máxima eficiência.',
+      image: motosserraImg,
     },
     {
       icon: Zap,
       title: 'Roçadeiras',
       description: 'Roçadeiras potentes para manutenção de terrenos e áreas verdes.',
+      image: rocadeiraImg,
     },
     {
       icon: Droplets,
       title: 'Pulverizadores',
       description: 'Pulverizadores profissionais para aplicação precisa de produtos.',
+      image: pulverizadorImg,
     },
     {
       icon: Wrench,
       title: 'Motobombas',
       description: 'Motobombas robustas para captação e transferência de água.',
+      image: motobombaImg,
     },
     {
       icon: Link,
       title: 'Correntes e peças',
       description: 'Correntes, limas, parafusos e peças de reposição para todos os equipamentos.',
+      image: correntesImg,
     },
     {
       icon: Ruler,
       title: 'Ferramentas',
       description: 'Chaves, martelos, trenas, lâminas, discos de amolar e videa.',
+      image: ferramentasImg,
     },
   ];
 
@@ -51,20 +64,32 @@ const Products = () => {
 
         {/* Products Grid */}
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
-          {products.map((product, index) => (
+          {products.map((product) => (
             <div
               key={product.title}
-              className="group bg-card rounded-xl p-8 shadow-md hover:shadow-xl transition-all duration-300 border border-border hover:border-accent/30"
+              className="group relative rounded-xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 h-72"
             >
-              <div className="w-16 h-16 bg-primary rounded-xl flex items-center justify-center mb-6 group-hover:bg-accent transition-colors duration-300">
-                <product.icon className="w-8 h-8 text-primary-foreground" />
+              {/* Background Image */}
+              <div 
+                className="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-110"
+                style={{ backgroundImage: `url(${product.image})` }}
+              />
+              
+              {/* Gradient Overlay */}
+              <div className="absolute inset-0 bg-gradient-to-t from-primary via-primary/70 to-transparent" />
+              
+              {/* Content */}
+              <div className="relative h-full flex flex-col justify-end p-6">
+                <div className="w-12 h-12 bg-accent rounded-lg flex items-center justify-center mb-4">
+                  <product.icon className="w-6 h-6 text-accent-foreground" />
+                </div>
+                <h3 className="text-xl font-heading font-bold text-primary-foreground mb-2">
+                  {product.title}
+                </h3>
+                <p className="text-primary-foreground/80 text-sm leading-relaxed">
+                  {product.description}
+                </p>
               </div>
-              <h3 className="text-xl font-heading font-bold text-foreground mb-3 group-hover:text-accent transition-colors duration-300">
-                {product.title}
-              </h3>
-              <p className="text-muted-foreground leading-relaxed">
-                {product.description}
-              </p>
             </div>
           ))}
         </div>
