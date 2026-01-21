@@ -21,6 +21,13 @@ import gallery7 from '@/assets/gallery/gallery-7.jpg';
 import gallery8 from '@/assets/gallery/gallery-8.jpg';
 import gallery9 from '@/assets/gallery/gallery-9.jpg';
 import gallery10 from '@/assets/gallery/gallery-10.jpg';
+import gallery11 from '@/assets/gallery/gallery-11.jpg';
+import gallery12 from '@/assets/gallery/gallery-12.jpg';
+import gallery13 from '@/assets/gallery/gallery-13.jpg';
+import gallery14 from '@/assets/gallery/gallery-14.jpg';
+import gallery15 from '@/assets/gallery/gallery-15.jpg';
+import gallery16 from '@/assets/gallery/gallery-16.jpg';
+import gallery17 from '@/assets/gallery/gallery-17.jpg';
 
 const images = [
   { src: gallery1, alt: 'Ferramentas e acessórios na loja' },
@@ -33,6 +40,13 @@ const images = [
   { src: gallery8, alt: 'Motosserra Husqvarna 281 XP' },
   { src: gallery9, alt: 'Motobomba Branco 2.0' },
   { src: gallery10, alt: 'Sabres e lâminas para motosserras' },
+  { src: gallery11, alt: 'Furadeiras Bristol para motosserra' },
+  { src: gallery12, alt: 'Fio de nylon para roçadeiras KWS' },
+  { src: gallery13, alt: 'Roçadeira Husqvarna 143RS' },
+  { src: gallery14, alt: 'Limas e acessórios STIHL, Oregon e K&F' },
+  { src: gallery15, alt: 'Limas com cabo para afiação' },
+  { src: gallery16, alt: 'Fachada da loja Bristom Motores' },
+  { src: gallery17, alt: 'Marcas parceiras - Husqvarna, Branco, Buffalo' },
 ];
 
 const Gallery = () => {
