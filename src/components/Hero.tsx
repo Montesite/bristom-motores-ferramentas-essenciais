@@ -1,24 +1,21 @@
 import { ArrowRight, Wrench, ShieldCheck, Clock } from 'lucide-react';
 import { Button } from '@/components/ui/button';
+import heroBg from '@/assets/hero-bg.jpg';
 
 const Hero = () => {
   return (
     <section
       id="inicio"
       className="relative min-h-screen flex items-center pt-20 overflow-hidden"
-      style={{
-        background: 'linear-gradient(135deg, hsl(212, 55%, 20%) 0%, hsl(212, 55%, 28%) 50%, hsl(212, 55%, 22%) 100%)',
-      }}
     >
-      {/* Background Pattern */}
-      <div className="absolute inset-0 opacity-10">
-        <div
-          className="absolute inset-0"
-          style={{
-            backgroundImage: `url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.4'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")`,
-          }}
-        />
-      </div>
+      {/* Background Image */}
+      <div 
+        className="absolute inset-0 bg-cover bg-center bg-no-repeat"
+        style={{ backgroundImage: `url(${heroBg})` }}
+      />
+      
+      {/* Dark Overlay */}
+      <div className="absolute inset-0 bg-primary/80" />
 
       {/* Decorative Elements */}
       <div className="absolute top-1/4 right-0 w-96 h-96 bg-accent/10 rounded-full blur-3xl" />
@@ -87,7 +84,7 @@ const Hero = () => {
           {/* Image/Visual */}
           <div className="hidden lg:flex justify-center animate-scale-in" style={{ animationDelay: '0.2s' }}>
             <div className="relative">
-              <div className="w-80 h-80 bg-accent/20 rounded-full flex items-center justify-center">
+              <div className="w-80 h-80 bg-accent/20 rounded-full flex items-center justify-center backdrop-blur-sm">
                 <img
                   src="/logo.png"
                   alt="Bristom Motores Logo"
