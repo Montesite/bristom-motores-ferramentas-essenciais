@@ -1,10 +1,8 @@
 import { Wrench, CheckCircle, Truck, HeadphonesIcon } from 'lucide-react';
 import { Button } from '@/components/ui/button';
-import { useParallax } from '@/hooks/use-parallax';
 import workshopImg from '@/assets/workshop.jpg';
 
 const Services = () => {
-  const imageParallax = useParallax(0.1);
   const services = [
     'Conserto de motosserras',
     'Reparo de roçadeiras',
@@ -40,8 +38,7 @@ const Services = () => {
           <img 
             src={workshopImg} 
             alt="Oficina Bristom Motores" 
-            className="w-full h-full object-cover will-change-transform scale-110"
-            style={{ transform: `translateY(${imageParallax}px) scale(1.1)` }}
+            className="w-full h-full object-cover"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-primary/90 via-primary/60 to-transparent flex items-center">
             <div className="p-6 sm:p-8 lg:p-12 max-w-xl">

@@ -1,5 +1,4 @@
 import { Cog, Wrench, Droplets, Zap, Link, Ruler } from 'lucide-react';
-import { useParallax } from '@/hooks/use-parallax';
 
 import motosserraImg from '@/assets/products/motosserra.jpg';
 import rocadeiraImg from '@/assets/products/rocadeira.jpg';
@@ -9,7 +8,6 @@ import correntesImg from '@/assets/products/correntes.jpg';
 import ferramentasImg from '@/assets/products/ferramentas.jpg';
 
 const Products = () => {
-  const decorParallax = useParallax(0.08);
   const products = [
     {
       icon: Cog,
@@ -50,16 +48,7 @@ const Products = () => {
   ];
 
   return (
-    <section id="produtos" className="section-padding bg-background relative overflow-hidden">
-      {/* Decorative parallax elements */}
-      <div 
-        className="absolute -top-20 -right-20 w-64 h-64 bg-accent/5 rounded-full blur-3xl will-change-transform"
-        style={{ transform: `translateY(${-decorParallax}px)` }}
-      />
-      <div 
-        className="absolute -bottom-20 -left-20 w-80 h-80 bg-primary/5 rounded-full blur-3xl will-change-transform"
-        style={{ transform: `translateY(${decorParallax}px)` }}
-      />
+    <section id="produtos" className="section-padding bg-background">
       <div className="container-custom">
         {/* Section Header */}
         <div className="text-center mb-16">

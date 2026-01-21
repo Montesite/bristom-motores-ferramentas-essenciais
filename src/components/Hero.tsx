@@ -1,38 +1,25 @@
 import { ArrowRight, Wrench, ShieldCheck, Clock } from 'lucide-react';
 import { Button } from '@/components/ui/button';
-import { useParallax } from '@/hooks/use-parallax';
 import heroBg from '@/assets/hero-bg.jpg';
 
 const Hero = () => {
-  const parallaxOffset = useParallax(0.4);
-  const decorOffset = useParallax(0.2);
-
   return (
     <section
       id="inicio"
       className="relative min-h-screen flex items-center pt-20 overflow-hidden"
     >
-      {/* Background Image with Parallax */}
+      {/* Background Image */}
       <div 
-        className="absolute inset-0 bg-cover bg-center bg-no-repeat will-change-transform"
-        style={{ 
-          backgroundImage: `url(${heroBg})`,
-          transform: `translateY(${parallaxOffset}px) scale(1.1)`
-        }}
+        className="absolute inset-0 bg-cover bg-center bg-no-repeat"
+        style={{ backgroundImage: `url(${heroBg})` }}
       />
       
       {/* Dark Overlay */}
       <div className="absolute inset-0 bg-primary/80" />
 
-      {/* Decorative Elements with Parallax */}
-      <div 
-        className="absolute top-1/4 right-0 w-96 h-96 bg-accent/10 rounded-full blur-3xl will-change-transform" 
-        style={{ transform: `translateY(${-decorOffset}px)` }}
-      />
-      <div 
-        className="absolute bottom-0 left-0 w-72 h-72 bg-accent/5 rounded-full blur-2xl will-change-transform" 
-        style={{ transform: `translateY(${decorOffset * 0.5}px)` }}
-      />
+      {/* Decorative Elements */}
+      <div className="absolute top-1/4 right-0 w-96 h-96 bg-accent/10 rounded-full blur-3xl" />
+      <div className="absolute bottom-0 left-0 w-72 h-72 bg-accent/5 rounded-full blur-2xl" />
 
       <div className="container-custom relative z-10">
         <div className="grid lg:grid-cols-2 gap-12 items-center">
