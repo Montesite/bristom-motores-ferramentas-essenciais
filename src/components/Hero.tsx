@@ -59,22 +59,22 @@ const Hero = () => {
             </div>
 
             {/* Features */}
-            <div className="grid grid-cols-3 gap-6 mt-12 animate-fade-in" style={{ animationDelay: '0.4s' }}>
-              <div className="text-center">
-                <div className="w-12 h-12 bg-accent/20 rounded-lg flex items-center justify-center mx-auto mb-3">
-                  <Wrench className="w-6 h-6 text-accent" />
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-6 mt-12 animate-fade-in" style={{ animationDelay: '0.4s' }}>
+              <div className="text-center flex sm:flex-col items-center sm:items-center gap-3 sm:gap-0">
+                <div className="w-10 h-10 sm:w-12 sm:h-12 bg-accent/20 rounded-lg flex items-center justify-center sm:mx-auto sm:mb-3">
+                  <Wrench className="w-5 h-5 sm:w-6 sm:h-6 text-accent" />
                 </div>
                 <p className="text-primary-foreground/80 text-sm font-medium">Oficina especializada</p>
               </div>
-              <div className="text-center">
-                <div className="w-12 h-12 bg-accent/20 rounded-lg flex items-center justify-center mx-auto mb-3">
-                  <ShieldCheck className="w-6 h-6 text-accent" />
+              <div className="text-center flex sm:flex-col items-center sm:items-center gap-3 sm:gap-0">
+                <div className="w-10 h-10 sm:w-12 sm:h-12 bg-accent/20 rounded-lg flex items-center justify-center sm:mx-auto sm:mb-3">
+                  <ShieldCheck className="w-5 h-5 sm:w-6 sm:h-6 text-accent" />
                 </div>
                 <p className="text-primary-foreground/80 text-sm font-medium">20 anos de experiência</p>
               </div>
-              <div className="text-center">
-                <div className="w-12 h-12 bg-accent/20 rounded-lg flex items-center justify-center mx-auto mb-3">
-                  <Clock className="w-6 h-6 text-accent" />
+              <div className="text-center flex sm:flex-col items-center sm:items-center gap-3 sm:gap-0">
+                <div className="w-10 h-10 sm:w-12 sm:h-12 bg-accent/20 rounded-lg flex items-center justify-center sm:mx-auto sm:mb-3">
+                  <Clock className="w-5 h-5 sm:w-6 sm:h-6 text-accent" />
                 </div>
                 <p className="text-primary-foreground/80 text-sm font-medium">Atendimento ágil</p>
               </div>

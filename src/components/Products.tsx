@@ -63,11 +63,11 @@ const Products = () => {
         </div>
 
         {/* Products Grid */}
-        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 lg:gap-8">
           {products.map((product) => (
             <div
               key={product.title}
-              className="group relative rounded-xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 h-72"
+              className="group relative rounded-xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 h-60 sm:h-72"
             >
               {/* Background Image */}
               <div 
@@ -79,14 +79,14 @@ const Products = () => {
               <div className="absolute inset-0 bg-gradient-to-t from-primary via-primary/70 to-transparent" />
               
               {/* Content */}
-              <div className="relative h-full flex flex-col justify-end p-6">
-                <div className="w-12 h-12 bg-accent rounded-lg flex items-center justify-center mb-4">
-                  <product.icon className="w-6 h-6 text-accent-foreground" />
+              <div className="relative h-full flex flex-col justify-end p-4 sm:p-6">
+                <div className="w-10 h-10 sm:w-12 sm:h-12 bg-accent rounded-lg flex items-center justify-center mb-3 sm:mb-4">
+                  <product.icon className="w-5 h-5 sm:w-6 sm:h-6 text-accent-foreground" />
                 </div>
-                <h3 className="text-xl font-heading font-bold text-primary-foreground mb-2">
+                <h3 className="text-lg sm:text-xl font-heading font-bold text-primary-foreground mb-1 sm:mb-2">
                   {product.title}
                 </h3>
-                <p className="text-primary-foreground/80 text-sm leading-relaxed">
+                <p className="text-primary-foreground/80 text-xs sm:text-sm leading-relaxed">
                   {product.description}
                 </p>
               </div>
@@ -95,22 +95,22 @@ const Products = () => {
         </div>
 
         {/* Brands */}
-        <div className="mt-20 text-center">
-          <h3 className="text-xl font-heading font-semibold text-foreground mb-8">
+        <div className="mt-12 sm:mt-16 lg:mt-20 text-center">
+          <h3 className="text-lg sm:text-xl font-heading font-semibold text-foreground mb-6 sm:mb-8">
             Trabalhamos com as melhores marcas
           </h3>
-          <div className="flex flex-wrap justify-center items-center gap-8 md:gap-16">
-            <div className="bg-secondary px-8 py-4 rounded-lg">
-              <span className="text-2xl font-heading font-bold text-primary">Husqvarna</span>
+          <div className="flex flex-col sm:flex-row flex-wrap justify-center items-center gap-4 sm:gap-8 md:gap-16">
+            <div className="bg-secondary px-6 sm:px-8 py-3 sm:py-4 rounded-lg w-full sm:w-auto">
+              <span className="text-xl sm:text-2xl font-heading font-bold text-primary">Husqvarna</span>
             </div>
-            <div className="bg-secondary px-8 py-4 rounded-lg">
-              <span className="text-2xl font-heading font-bold text-primary">Branco</span>
+            <div className="bg-secondary px-6 sm:px-8 py-3 sm:py-4 rounded-lg w-full sm:w-auto">
+              <span className="text-xl sm:text-2xl font-heading font-bold text-primary">Branco</span>
             </div>
-            <div className="bg-secondary px-8 py-4 rounded-lg">
-              <span className="text-2xl font-heading font-bold text-primary">Buffalo</span>
+            <div className="bg-secondary px-6 sm:px-8 py-3 sm:py-4 rounded-lg w-full sm:w-auto">
+              <span className="text-xl sm:text-2xl font-heading font-bold text-primary">Buffalo</span>
             </div>
           </div>
-          <p className="text-muted-foreground mt-6">
+          <p className="text-muted-foreground text-sm sm:text-base mt-4 sm:mt-6">
             Entrega técnica inclusa para máquinas destas marcas
           </p>
         </div>

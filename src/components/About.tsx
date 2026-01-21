@@ -62,18 +62,18 @@ const About = () => {
         </div>
 
         {/* Mission, Vision, Values */}
-        <div className="grid md:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 md:gap-8">
           {values.map((item, index) => (
             <div
               key={item.title}
-              className="bg-card rounded-xl p-8 shadow-lg card-hover"
+              className="bg-card rounded-xl p-6 md:p-8 shadow-lg card-hover"
               style={{ animationDelay: `${index * 0.1}s` }}
             >
-              <div className="w-14 h-14 bg-accent/10 rounded-xl flex items-center justify-center mb-6">
-                <item.icon className="w-7 h-7 text-accent" />
+              <div className="w-12 h-12 md:w-14 md:h-14 bg-accent/10 rounded-xl flex items-center justify-center mb-4 md:mb-6">
+                <item.icon className="w-6 h-6 md:w-7 md:h-7 text-accent" />
               </div>
-              <h3 className="text-xl font-heading font-bold text-foreground mb-4">{item.title}</h3>
-              <p className="text-muted-foreground leading-relaxed">{item.description}</p>
+              <h3 className="text-lg md:text-xl font-heading font-bold text-foreground mb-3 md:mb-4">{item.title}</h3>
+              <p className="text-muted-foreground text-sm md:text-base leading-relaxed">{item.description}</p>
             </div>
           ))}
         </div>

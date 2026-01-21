@@ -42,19 +42,19 @@ const Contact = () => {
           <div className="w-20 h-1 bg-accent mx-auto rounded-full mt-6" />
         </div>
 
-        <div className="grid lg:grid-cols-2 gap-12">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12">
           {/* Contact Info */}
-          <div className="space-y-6">
+          <div className="space-y-4 sm:space-y-6">
             {contactInfo.map((info) => (
               <div
                 key={info.title}
-                className="bg-card rounded-xl p-6 shadow-md flex items-start gap-4"
+                className="bg-card rounded-xl p-4 sm:p-6 shadow-md flex items-start gap-3 sm:gap-4"
               >
-                <div className="w-12 h-12 bg-primary rounded-lg flex items-center justify-center flex-shrink-0">
-                  <info.icon className="w-6 h-6 text-primary-foreground" />
+                <div className="w-10 h-10 sm:w-12 sm:h-12 bg-primary rounded-lg flex items-center justify-center flex-shrink-0">
+                  <info.icon className="w-5 h-5 sm:w-6 sm:h-6 text-primary-foreground" />
                 </div>
-                <div>
-                  <h3 className="font-heading font-semibold text-foreground mb-1">
+                <div className="min-w-0 flex-1">
+                  <h3 className="font-heading font-semibold text-foreground text-sm sm:text-base mb-1">
                     {info.title}
                   </h3>
                   {info.href ? (
@@ -62,20 +62,20 @@ const Contact = () => {
                       href={info.href}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="text-muted-foreground hover:text-accent transition-colors"
+                      className="text-muted-foreground hover:text-accent transition-colors text-sm sm:text-base break-words"
                     >
                       {info.content}
                     </a>
                   ) : (
-                    <p className="text-muted-foreground">{info.content}</p>
+                    <p className="text-muted-foreground text-sm sm:text-base">{info.content}</p>
                   )}
                 </div>
               </div>
             ))}
 
             {/* Social Media */}
-            <div className="bg-card rounded-xl p-6 shadow-md">
-              <h3 className="font-heading font-semibold text-foreground mb-4">
+            <div className="bg-card rounded-xl p-4 sm:p-6 shadow-md">
+              <h3 className="font-heading font-semibold text-foreground text-sm sm:text-base mb-3 sm:mb-4">
                 Siga-nos nas redes sociais
               </h3>
               <div className="flex gap-4">
@@ -83,20 +83,20 @@ const Contact = () => {
                   href="https://www.instagram.com/bristom_motores"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-12 h-12 bg-primary rounded-lg flex items-center justify-center hover:bg-accent transition-colors"
+                  className="w-10 h-10 sm:w-12 sm:h-12 bg-primary rounded-lg flex items-center justify-center hover:bg-accent transition-colors"
                 >
-                  <Instagram className="w-6 h-6 text-primary-foreground" />
+                  <Instagram className="w-5 h-5 sm:w-6 sm:h-6 text-primary-foreground" />
                 </a>
               </div>
             </div>
           </div>
 
           {/* CTA Card */}
-          <div className="bg-primary rounded-2xl p-8 md:p-12 text-center flex flex-col justify-center">
-            <h3 className="text-2xl md:text-3xl font-heading font-bold text-primary-foreground mb-4">
+          <div className="bg-primary rounded-2xl p-6 sm:p-8 md:p-12 text-center flex flex-col justify-center">
+            <h3 className="text-xl sm:text-2xl md:text-3xl font-heading font-bold text-primary-foreground mb-3 sm:mb-4">
               Precisando de ajuda?
             </h3>
-            <p className="text-primary-foreground/80 mb-8 max-w-md mx-auto">
+            <p className="text-primary-foreground/80 text-sm sm:text-base mb-6 sm:mb-8 max-w-md mx-auto">
               Fale diretamente conosco pelo WhatsApp. Estamos prontos para ajudar 
               você a encontrar a melhor solução.
             </p>
@@ -106,12 +106,12 @@ const Contact = () => {
               rel="noopener noreferrer"
               className="inline-block"
             >
-              <Button size="lg" className="bg-accent hover:bg-accent/90 text-accent-foreground font-semibold text-lg px-8">
-                <Phone className="w-5 h-5 mr-2" />
+              <Button size="lg" className="bg-accent hover:bg-accent/90 text-accent-foreground font-semibold text-base sm:text-lg px-6 sm:px-8 w-full sm:w-auto">
+                <Phone className="w-4 h-4 sm:w-5 sm:h-5 mr-2" />
                 Chamar no WhatsApp
               </Button>
             </a>
-            <p className="text-primary-foreground/60 text-sm mt-6">
+            <p className="text-primary-foreground/60 text-xs sm:text-sm mt-4 sm:mt-6">
               Atendimento de segunda a sexta, das 06:00 às 17:00
             </p>
           </div>
