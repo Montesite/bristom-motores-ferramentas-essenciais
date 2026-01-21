@@ -54,7 +54,7 @@ const Hero = () => {
                 <Button
                   size="lg"
                   variant="outline"
-                  className="w-full sm:w-auto border-primary-foreground/40 text-primary-foreground hover:bg-primary-foreground/10 hover:text-primary-foreground font-semibold text-lg px-8 py-6"
+                  className="w-full sm:w-auto border-primary-foreground text-primary-foreground bg-primary-foreground/10 hover:bg-primary-foreground hover:text-primary font-semibold text-lg px-8 py-6"
                 >
                   Ver produtos
                 </Button>
