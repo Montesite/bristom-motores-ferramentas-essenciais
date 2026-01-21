@@ -1,6 +1,5 @@
 import { MapPin, Phone, Mail, Clock, Instagram } from 'lucide-react';
 import { Button } from '@/components/ui/button';
-import storeExteriorImg from '@/assets/store-exterior.jpg';
 
 const Contact = () => {
   const contactInfo = [
@@ -92,36 +91,29 @@ const Contact = () => {
             </div>
           </div>
 
-          {/* Store Image with CTA */}
-          <div className="relative rounded-2xl overflow-hidden">
-            <img 
-              src={storeExteriorImg} 
-              alt="Fachada da loja Bristom Motores" 
-              className="w-full h-full object-cover min-h-[300px] sm:min-h-[400px]"
-            />
-            <div className="absolute inset-0 bg-gradient-to-t from-primary via-primary/60 to-transparent flex flex-col justify-end p-6 sm:p-8 md:p-12">
-              <h3 className="text-xl sm:text-2xl md:text-3xl font-heading font-bold text-primary-foreground mb-3 sm:mb-4">
-                Precisando de ajuda?
-              </h3>
-              <p className="text-primary-foreground/80 text-sm sm:text-base mb-6 sm:mb-8 max-w-md">
-                Fale diretamente conosco pelo WhatsApp. Estamos prontos para ajudar 
-                você a encontrar a melhor solução.
-              </p>
-              <a
-                href="https://wa.me/5568981040658"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-block"
-              >
-                <Button size="lg" className="bg-accent hover:bg-accent/90 text-accent-foreground font-semibold text-base sm:text-lg px-6 sm:px-8 w-full sm:w-auto">
-                  <Phone className="w-4 h-4 sm:w-5 sm:h-5 mr-2" />
-                  Chamar no WhatsApp
-                </Button>
-              </a>
-              <p className="text-primary-foreground/60 text-xs sm:text-sm mt-4 sm:mt-6">
-                Atendimento de segunda a sexta, das 06:00 às 17:00
-              </p>
-            </div>
+          {/* CTA Card */}
+          <div className="bg-primary rounded-2xl p-6 sm:p-8 md:p-12 text-center flex flex-col justify-center">
+            <h3 className="text-xl sm:text-2xl md:text-3xl font-heading font-bold text-primary-foreground mb-3 sm:mb-4">
+              Precisando de ajuda?
+            </h3>
+            <p className="text-primary-foreground/80 text-sm sm:text-base mb-6 sm:mb-8 max-w-md mx-auto">
+              Fale diretamente conosco pelo WhatsApp. Estamos prontos para ajudar 
+              você a encontrar a melhor solução.
+            </p>
+            <a
+              href="https://wa.me/5568981040658"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-block"
+            >
+              <Button size="lg" className="bg-accent hover:bg-accent/90 text-accent-foreground font-semibold text-base sm:text-lg px-6 sm:px-8 w-full sm:w-auto">
+                <Phone className="w-4 h-4 sm:w-5 sm:h-5 mr-2" />
+                Chamar no WhatsApp
+              </Button>
+            </a>
+            <p className="text-primary-foreground/60 text-xs sm:text-sm mt-4 sm:mt-6">
+              Atendimento de segunda a sexta, das 06:00 às 17:00
+            </p>
           </div>
         </div>
       </div>
