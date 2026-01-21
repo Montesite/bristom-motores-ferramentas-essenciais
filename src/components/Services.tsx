@@ -1,5 +1,6 @@
 import { Wrench, CheckCircle, Truck, HeadphonesIcon } from 'lucide-react';
 import { Button } from '@/components/ui/button';
+import workshopImg from '@/assets/workshop.jpg';
 
 const Services = () => {
   const services = [
@@ -32,17 +33,29 @@ const Services = () => {
   return (
     <section id="servicos" className="section-padding bg-primary text-primary-foreground">
       <div className="container-custom">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center">
+        {/* Workshop Image Banner */}
+        <div className="relative rounded-2xl overflow-hidden mb-12 h-48 sm:h-64 lg:h-80">
+          <img 
+            src={workshopImg} 
+            alt="Oficina Bristom Motores" 
+            className="w-full h-full object-cover"
+          />
+          <div className="absolute inset-0 bg-gradient-to-r from-primary/90 via-primary/60 to-transparent flex items-center">
+            <div className="p-6 sm:p-8 lg:p-12 max-w-xl">
+              <h2 className="text-2xl sm:text-3xl md:text-4xl font-heading font-bold mb-2 sm:mb-4">
+                Serviços <span className="text-accent">especializados</span>
+              </h2>
+              <p className="text-primary-foreground/80 text-sm sm:text-base leading-relaxed">
+                Nossa oficina conta com profissionais experientes para manutenção e reparo 
+                de todos os tipos de equipamentos.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-start">
           {/* Content */}
           <div>
-            <h2 className="text-2xl sm:text-3xl md:text-4xl font-heading font-bold mb-4 sm:mb-6">
-              Serviços <span className="text-accent">especializados</span>
-            </h2>
-            <p className="text-primary-foreground/80 text-sm sm:text-base mb-6 sm:mb-8 leading-relaxed">
-              Nossa oficina conta com profissionais experientes para manutenção e reparo 
-              de todos os tipos de equipamentos. Garantimos qualidade e agilidade em cada serviço.
-            </p>
-
             <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4 mb-6 sm:mb-8">
               {services.map((service) => (
                 <li key={service} className="flex items-center gap-2 sm:gap-3">
