@@ -1,5 +1,5 @@
 import { Target, Eye, Heart, History } from 'lucide-react';
-
+import storeFront from '@/assets/store-front.jpg';
 const About = () => {
   const values = [
     {
@@ -49,27 +49,14 @@ const About = () => {
             </p>
           </div>
 
-          {/* Image/Stats */}
+          {/* Store Image */}
           <div className="order-1 lg:order-2">
-            <div className="bg-primary rounded-2xl p-8 text-center">
-              <div className="grid grid-cols-2 gap-6">
-                <div className="bg-primary-foreground/10 rounded-xl p-6">
-                  <span className="text-4xl font-heading font-bold text-accent">20+</span>
-                  <p className="text-primary-foreground/80 text-sm mt-2">Anos de experiência</p>
-                </div>
-                <div className="bg-primary-foreground/10 rounded-xl p-6">
-                  <span className="text-4xl font-heading font-bold text-accent">1000+</span>
-                  <p className="text-primary-foreground/80 text-sm mt-2">Clientes atendidos</p>
-                </div>
-                <div className="bg-primary-foreground/10 rounded-xl p-6">
-                  <span className="text-4xl font-heading font-bold text-accent">3</span>
-                  <p className="text-primary-foreground/80 text-sm mt-2">Marcas parceiras</p>
-                </div>
-                <div className="bg-primary-foreground/10 rounded-xl p-6">
-                  <span className="text-4xl font-heading font-bold text-accent">100%</span>
-                  <p className="text-primary-foreground/80 text-sm mt-2">Comprometimento</p>
-                </div>
-              </div>
+            <div className="rounded-2xl overflow-hidden shadow-xl">
+              <img 
+                src={storeFront} 
+                alt="Fachada da loja Bristom Motores" 
+                className="w-full h-auto object-cover"
+              />
             </div>
           </div>
         </div>
