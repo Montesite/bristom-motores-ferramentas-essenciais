@@ -6,22 +6,22 @@ const Footer = () => {
   return (
     <footer className="bg-primary text-primary-foreground">
       <div className="container-custom section-padding pb-8">
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 mb-8 sm:mb-12">
           {/* Logo & About */}
-          <div className="lg:col-span-2">
+          <div className="sm:col-span-2 lg:col-span-2">
             <div className="flex items-center gap-3 mb-4">
               <img
                 src="/logo.png"
                 alt="Logo Bristom Motores"
-                className="h-12 w-auto"
+                className="h-10 sm:h-12 w-auto"
               />
-              <span className="font-heading font-bold text-xl">Bristom Motores</span>
+              <span className="font-heading font-bold text-lg sm:text-xl">Bristom Motores</span>
             </div>
-            <p className="text-primary-foreground/70 leading-relaxed mb-4 max-w-md">
+            <p className="text-primary-foreground/70 text-sm sm:text-base leading-relaxed mb-4 max-w-md">
               Seu amigo todo dia. Há mais de 20 anos fornecendo as melhores peças, 
               ferramentas e maquinário para o seu trabalho.
             </p>
-            <p className="text-primary-foreground/60 text-sm">
+            <p className="text-primary-foreground/60 text-xs sm:text-sm">
               CNPJ: 22.931.867/0001-01
             </p>
           </div>
