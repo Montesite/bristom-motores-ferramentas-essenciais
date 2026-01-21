@@ -1,6 +1,9 @@
 import { Target, Eye, Heart, History } from 'lucide-react';
+import { useParallax } from '@/hooks/use-parallax';
 import storeFront from '@/assets/store-front.jpg';
+
 const About = () => {
+  const imageParallax = useParallax(0.15);
   const values = [
     {
       icon: Eye,
@@ -49,9 +52,12 @@ const About = () => {
             </p>
           </div>
 
-          {/* Store Image */}
-          <div className="order-1 lg:order-2">
-            <div className="rounded-2xl overflow-hidden shadow-xl">
+          {/* Store Image with Parallax */}
+          <div className="order-1 lg:order-2 overflow-hidden">
+            <div 
+              className="rounded-2xl overflow-hidden shadow-xl will-change-transform"
+              style={{ transform: `translateY(${-imageParallax}px)` }}
+            >
               <img 
                 src={storeFront} 
                 alt="Fachada da loja Bristom Motores" 
